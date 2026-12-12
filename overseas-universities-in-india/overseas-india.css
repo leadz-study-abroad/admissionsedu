@@ -20,6 +20,7 @@
 .bristol-card .university-mark{background:#5e1a16}.bristol-card .university-mark img{max-width:215px;max-height:88px}
 .vu-card .university-mark{background:#111}.vu-card .university-mark img{max-width:215px;max-height:88px}
 .illinois-card .university-mark{background:#221f20}.illinois-card .university-mark img{max-width:180px;max-height:88px}
+.birkbeck-card .university-mark{padding:0;background:#5a0f2d}.birkbeck-card .university-mark img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center top}
 .university-number{position:absolute;right:34px;top:34px;color:#899780;font:800 .78rem "Manrope",sans-serif}
 .university-type{margin:30px 0 10px;color:#619326;text-transform:uppercase;letter-spacing:.12em;font:800 .72rem "Manrope",sans-serif}
 .india-university-card h3{margin:0;font-size:clamp(1.75rem,3vw,2.35rem)}
